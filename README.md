@@ -2,6 +2,8 @@
 
 **Try the live bot → [@codepker_bot on Telegram](https://t.me/codepker_bot)**
 
+![Telegram Bot Page](assets/telegram-bot-page.png)
+
 ---
 
 ## Overview
