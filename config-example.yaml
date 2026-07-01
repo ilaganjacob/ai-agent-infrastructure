@@ -1,0 +1,37 @@
+# Sanitized configuration example
+# This shows the structure without exposing secrets.
+
+model:
+  default: deepseek/deepseek-v4-flash
+  provider: nous
+  base_url: https://inference-api.nousresearch.com/v1
+
+agent:
+  max_turns: 150
+  reasoning_effort: medium
+
+terminal:
+  backend: local
+  timeout: 180
+
+gateway:
+  platforms:
+    telegram:
+      enabled: true
+
+web:
+  backend: firecrawl
+  use_gateway: true
+
+browser:
+  cloud_provider: browser-use
+  use_gateway: true
+
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+
+compression:
+  enabled: true
+  threshold: 0.75
+  target_ratio: 0.3
