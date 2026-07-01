@@ -15,20 +15,20 @@ Designed, provisioned, and maintained from scratch — demonstrating cloud infra
 ## Architecture
 
 ```
-┌─────────────────┐       ┌─────────────────────────────────────┐
-│   Telegram       │       │   DigitalOcean VPS (Ubuntu 22.04)  │
+┌──────────────────┐       ┌─────────────────────────────────────┐
+│   Telegram       │       │   DigitalOcean VPS (Ubuntu 22.04)   │
 │   (iPhone,       │◄─────►│                                     │
 │    Laptop)       │       │  ┌───────────────────────────────┐  │
-└─────────────────┘       │  │  hermes-gateway.service        │  │
+└──────────────────┘       │  │ hermes-gateway.service        │  │
                            │  │  (systemd — 24/7)             │  │
                            │  │                               │  │
                            │  │  ┌─────────────────────────┐  │  │
                            │  │  │  Hermes AI Agent        │  │  │
                            │  │  │  • LLM reasoning        │  │  │
                            │  │  │  • Web search & extract │  │  │
-                           │  │  │  • Code execution        │  │  │
-                           │  │  │  • File operations       │  │  │
-                           │  │  │  • Sub-agent delegation  │  │  │
+                           │  │  │  • Code execution       │  │  │
+                           │  │  │  • File operations      │  │  │
+                           │  │  │  • Sub-agent delegation │  │  │
                            │  │  └─────────────────────────┘  │  │
                            │  │                               │  │
                            │  │  ┌─────────────────────────┐  │  │
